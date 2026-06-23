@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Password Generator</h1>
+            <p>Create a secure password easily</p>
+        </header>
+
+        <main>
+            <div class="output-container">
+                <input type="text" id="password-output" readonly placeholder="Your password">
+                <button id="copy-btn" title="Copy to clipboard">Copy</button>
+            </div>
+            <p id="copy-message" class="hidden">Copied to clipboard!</p>
+
+            <div class="controls-container">
+                <div class="control-group">
+                    <div class="length-header">
+                        <label for="length-slider">Password Length:</label>
+                        <span id="length-display">12</span>
+                    </div>
+                    <input type="range" id="length-slider" min="6" max="20" value="12">
+                </div>
+
+                <div class="control-group checkboxes">
+                    <label>
+                        <input type="checkbox" id="uppercase" checked>
+                        Uppercase Letters (A-Z)
+                    </label>
+                    <label>
+                        <input type="checkbox" id="lowercase" checked>
+                        Lowercase Letters (a-z)
+                    </label>
+                    <label>
+                        <input type="checkbox" id="numbers" checked>
+                        Numbers (0-9)
+                    </label>
+                    <label>
+                        <input type="checkbox" id="symbols" checked>
+                        Symbols (!@#$...)
+                    </label>
+                </div>
+
+                <div class="strength-section">
+                    <span>Strength:</span>
+                    <span id="strength-display" class="strength-medium">Medium</span>
+                </div>
+
+                <button id="generate-btn">Generate Password</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
